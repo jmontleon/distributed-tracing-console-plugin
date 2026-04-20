@@ -52,7 +52,7 @@ function TraceDetailPageBody() {
   const location = useLocation();
 
   return (
-    <PageSection variant="light">
+    <PageSection hasBodyWrapper={false} >
       <Stack>
         <Breadcrumb>
           <BreadcrumbItem>

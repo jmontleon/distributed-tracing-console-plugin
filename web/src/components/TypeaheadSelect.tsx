@@ -247,9 +247,7 @@ export function TypeaheadSelect(props: TypeaheadSelectProps) {
 
         {props.allowClear && (
           <TextInputGroupUtilities {...(!inputValue ? { style: { display: 'none' } } : {})}>
-            <Button variant="plain" onClick={onClearButtonClick} aria-label="Clear input value">
-              <TimesIcon aria-hidden />
-            </Button>
+            <Button icon={<TimesIcon aria-hidden />} variant="plain" onClick={onClearButtonClick} aria-label="Clear input value" />
           </TextInputGroupUtilities>
         )}
       </TextInputGroup>

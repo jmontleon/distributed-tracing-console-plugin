@@ -11,8 +11,6 @@ import {
   EmptyStateActions,
   EmptyStateBody,
   EmptyStateFooter,
-  EmptyStateHeader,
-  EmptyStateIcon,
   MenuToggle,
   Page,
   PageSection,
@@ -85,16 +83,11 @@ function TempoOperatorNotInstalledState() {
   const { t } = useTranslation('plugin__distributed-tracing-console-plugin');
   return (
     <>
-      <PageSection variant="light">
+      <PageSection hasBodyWrapper={false} >
         <Title headingLevel="h1">{t('Traces')}</Title>
       </PageSection>
-      <PageSection>
-        <EmptyState>
-          <EmptyStateHeader
-            titleText={t("Tempo operator isn't installed yet")}
-            headingLevel="h4"
-            icon={<EmptyStateIcon icon={WrenchIcon} />}
-          />
+      <PageSection hasBodyWrapper={false}>
+        <EmptyState  headingLevel="h4" icon={WrenchIcon}  titleText={t("Tempo operator isn't installed yet")}>
           <EmptyStateBody>
             {t(
               'To get started, install the Tempo operator and create a TempoStack or TempoMonolithic instance with multi-tenancy enabled.',
@@ -119,16 +112,11 @@ function NoTempoInstance() {
 
   return (
     <>
-      <PageSection variant="light">
+      <PageSection hasBodyWrapper={false} >
         <Title headingLevel="h1">{t('Traces')}</Title>
       </PageSection>
-      <PageSection>
-        <EmptyState>
-          <EmptyStateHeader
-            titleText={t('No Tempo instances yet')}
-            headingLevel="h4"
-            icon={<EmptyStateIcon icon={PlusCircleIcon} />}
-          />
+      <PageSection hasBodyWrapper={false}>
+        <EmptyState  headingLevel="h4" icon={PlusCircleIcon}  titleText={t('No Tempo instances yet')}>
           <EmptyStateBody>
             {t(
               'To get started, create a TempoStack or TempoMonolithic instance with multi-tenancy enabled.',
@@ -186,7 +174,7 @@ interface ErrorStateProps {
 function ErrorState({ errorType, error }: ErrorStateProps) {
   const { t } = useTranslation('plugin__distributed-tracing-console-plugin');
   return (
-    <PageSection variant="light">
+    <PageSection hasBodyWrapper={false} >
       <Stack hasGutter>
         <Title headingLevel="h1">{t('Tracing')}</Title>
         <Divider />
