@@ -113,7 +113,7 @@ export function TypeaheadSelect(props: TypeaheadSelectProps) {
 
   const onSelect = (
     _event: React.MouseEvent<Element, MouseEvent> | undefined,
-    value: string | number | undefined,
+    value: SelectOptionProps['value'] | undefined,
   ) => {
     if (value && value !== NO_RESULTS) {
       const optionText = selectOptions.find((option) => option.value === value)?.children;

@@ -52,7 +52,7 @@ function TraceDetailPageBody() {
   const location = useLocation();
 
   return (
-    <PageSection variant="light">
+    <PageSection variant="secondary">
       <Stack>
         <Breadcrumb>
           <BreadcrumbItem>
@@ -70,7 +70,7 @@ function TraceDetailPageBody() {
               <Title headingLevel="h1">
                 <TraceTitle />
               </Title>
-              <Divider className="pf-v5-u-my-md" />
+              <Divider className="pf-v6-u-my-md" />
               <StackItem isFilled>
                 <TraceQueryPanelWrapper>
                   <TracingGanttChart.PanelComponent

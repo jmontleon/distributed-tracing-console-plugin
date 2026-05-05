@@ -43,7 +43,7 @@ export function QueryBrowser() {
   );
 
   return (
-    <PageSection variant="light">
+    <PageSection variant="secondary">
       <PersesWrapper>
         <PersesDashboardWrapper timeRange={timeRange} setTimeRange={setTimeRange}>
           <QueryBrowserBody />
@@ -70,7 +70,7 @@ export function QueryBrowserBody() {
   );
 
   return (
-    <PageSection variant="light">
+    <PageSection variant="secondary">
       <Stack hasGutter>
         <Level hasGutter>
           <Title headingLevel="h1">{t('Traces')}</Title>

@@ -33,7 +33,7 @@ export function BasicSelect({
 
   const onSelect = (
     _event: React.MouseEvent<Element, MouseEvent> | undefined,
-    value: string | number | undefined,
+    value: SelectOptionProps['value'] | undefined,
   ) => {
     setSelected(value as string);
     setIsOpen(false);

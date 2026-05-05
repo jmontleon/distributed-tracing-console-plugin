@@ -39,7 +39,6 @@ export function ScatterPlot() {
         <FlexItem align={{ default: 'alignRight' }}>
           <Button
             variant="link"
-            className="pf-m-link pf-v5-u-text-align-right"
             onClick={() => setVisible(!isVisible)}
           >
             {isVisible ? (
