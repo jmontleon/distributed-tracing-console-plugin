@@ -27,7 +27,7 @@ export function ScatterPlot() {
 
   const noResults = (
     <Bullseye>
-      <EmptyState>
+      <EmptyState titleText={t('No results')}>
         <EmptyStateBody>{t('No datapoints found.')}</EmptyStateBody>
       </EmptyState>
     </Bullseye>
@@ -39,18 +39,12 @@ export function ScatterPlot() {
         <FlexItem align={{ default: 'alignRight' }}>
           <Button
             variant="link"
-            className="pf-m-link pf-v5-u-text-align-right"
+            className="pf-m-link"
+            style={{ textAlign: 'right' }}
             onClick={() => setVisible(!isVisible)}
+            icon={isVisible ? <CompressIcon /> : <ExpandIcon />}
           >
-            {isVisible ? (
-              <>
-                <CompressIcon /> {t('Hide graph')}
-              </>
-            ) : (
-              <>
-                <ExpandIcon /> {t('Show graph')}
-              </>
-            )}
+            {isVisible ? t('Hide graph') : t('Show graph')}
           </Button>
         </FlexItem>
       </Flex>

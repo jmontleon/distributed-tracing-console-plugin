@@ -113,7 +113,7 @@ export function TypeaheadSelect(props: TypeaheadSelectProps) {
 
   const onSelect = (
     _event: React.MouseEvent<Element, MouseEvent> | undefined,
-    value: string | number | undefined,
+    value: SelectOptionProps['value'] | undefined,
   ) => {
     if (value && value !== NO_RESULTS) {
       const optionText = selectOptions.find((option) => option.value === value)?.children;
@@ -247,9 +247,7 @@ export function TypeaheadSelect(props: TypeaheadSelectProps) {
 
         {props.allowClear && (
           <TextInputGroupUtilities {...(!inputValue ? { style: { display: 'none' } } : {})}>
-            <Button variant="plain" onClick={onClearButtonClick} aria-label="Clear input value">
-              <TimesIcon aria-hidden />
-            </Button>
+            <Button variant="plain" onClick={onClearButtonClick} aria-label="Clear input value" icon={<TimesIcon aria-hidden />} />
           </TextInputGroupUtilities>
         )}
       </TextInputGroup>
